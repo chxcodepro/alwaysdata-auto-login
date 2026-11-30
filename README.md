@@ -45,6 +45,10 @@ Actions 使用这里设置的 **alwaysdata 密码**。Google 密码与 Google Co
 - [GitHub 定时工作流停用规则](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)
 - [GitHub 定时事件与调度限制](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
+## 友情链接
+
+- [LINUX DO](https://linux.do/)
+
 ## 许可证
 
 [MIT](LICENSE)
