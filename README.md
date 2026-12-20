@@ -51,4 +51,4 @@ Actions 使用这里设置的 **alwaysdata 密码**。Google 密码与 Google Co
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
